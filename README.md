@@ -2,6 +2,8 @@
 
 **[가상데이터·테스트데이터 자료실 — 한국어 목록과 다운로드](DATA_CATALOG_KO.md)**
 
+**AI 작업 시작:** [자료 선택·분석·추가를 위한 안내](AI_START_HERE.md)
+
 [Open the Korean data catalog](DATA_CATALOG_KO.md) for datasets, codebooks, download links and first-use examples.
 This public catalog holds **entirely synthetic** datasets and reproducible learning material for research applications. Each app owns a versioned folder, generator, questionnaire, codebook, manual, and verification script. Large data and video files are attached to GitHub Releases rather than embedded in app runtime images or Git history.
 

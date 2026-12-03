@@ -1,5 +1,7 @@
 # 가상데이터·테스트데이터 자료실
 
+**AI에게 작업을 맡길 때:** [AI 작업 안내와 요청 예문](AI_START_HERE.md)
+
 예제 데이터, 가상 데이터, 테스트 데이터(synthetic data, sample data)를 용도별로 찾고 내려받는 한국어 목록이다. 모든 자료는 교육·개발용 합성자료다.
 
 **처음 시작:** [이동 설문 CSV](https://github.com/cnucho/research-app-examples/releases/download/lca-mca-tutorial-v1/mobility_survey.csv)와 [코드북](https://github.com/cnucho/research-app-examples/releases/download/lca-mca-tutorial-v1/codebook.json)을 내려받는다.  
