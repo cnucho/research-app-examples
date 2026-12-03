@@ -1,5 +1,8 @@
 # Research app examples
 
+**[가상데이터·테스트데이터 자료실 — 한국어 목록과 다운로드](DATA_CATALOG_KO.md)**
+
+[Open the Korean data catalog](DATA_CATALOG_KO.md) for datasets, codebooks, download links and first-use examples.
 This public catalog holds **entirely synthetic** datasets and reproducible learning material for research applications. Each app owns a versioned folder, generator, questionnaire, codebook, manual, and verification script. Large data and video files are attached to GitHub Releases rather than embedded in app runtime images or Git history.
 
 ## Available packages
